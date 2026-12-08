@@ -56,3 +56,82 @@ import java.util.*;
          }
      }
  }
+7.Greatest of two number 
+import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int num1 = sc.nextInt();
+         int num2 = sc.nextInt();
+         if(num1 > num2){
+             System.out.println(num1 + " is greater");
+         }
+         else{
+             System.out.println(num2 + " is greater");
+         }
+     }
+ }
+8.Check whether the given number is positive,negative or zero
+import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int num = sc.nextInt();
+         if(num == 0){
+             System.out.println("Zero");
+         }
+         else if ( num > 0){
+             System.out.println("Positive");
+         }
+         else{
+             System.out.println("Negative");
+         }
+     }
+ }
+9.Check whether the given number is divisible by 3 or not divisible by 3
+import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int num = sc.nextInt();
+         int rem = num%3;
+         if(rem == 0){
+             System.out.println("DIVISIBLE BY 3");
+         }
+         else{
+             System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+rem);
+         }
+     }
+ }
+10.Check the given number is divisible by 3 print Hi ,is divisible by 5 print Hello if the number is divisible by 3 and 5 print HiHello
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int num = sc.nextInt();
+         if(num%3 == 0 && num%5 == 0){
+             System.out.println("HiHello");
+         }
+         else if(num%5 == 0){
+             System.out.println("Hello ");
+         }
+         else if(num%3 == 0 ) {
+             System.out.println("Hi");
+         }
+        
+     }
+ }
+11.Check whether the given year is leap year or not leap year
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int num = sc.nextInt();
+         if (num%400 == 0 || (num%4==0 && num%100 != 0)) {
+             System.out.print("The given year is leap year.");
+         }
+         else {
+             System.out.print("The given year is not leap year.");
+         }
+     }
+ }
