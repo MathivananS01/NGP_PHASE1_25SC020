@@ -1,5 +1,16 @@
+1.Simple Output
 class Main {
     public static void main(String[] args){
         System.out.println("NGP \"CS\" batch");
     }
+}
+2.Unit number
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+      Scanner m = new Scanner(System.in);
+      int n = m.nextInt();
+      int d = n%10;
+      System.out.println(d);
+    } 
 }
