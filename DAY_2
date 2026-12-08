@@ -14,3 +14,31 @@ class Main{
       System.out.println(d);
     } 
 }
+3.Float int get and print in the result
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+      Scanner m = new Scanner(System.in);
+      float num = m.nextFloat();
+      System.out.println(num);
+    } 
+}
+4.Displaying the round off value for the given float value
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+      Scanner m = new Scanner(System.in);
+      float num = m.nextFloat();
+      System.out.printf("%.2f",num,);
+      System.out.printf("%f",num);
+    } 
+}
+5.Character printing from a given string
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char ch = sc.next().charAt(0);
+        System.out.println(ch);
+    }
+}
