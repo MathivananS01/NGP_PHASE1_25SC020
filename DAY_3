@@ -1,0 +1,182 @@
+1.Check whether the given is represented the time.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int s = sc.nextInt();
+        if ((h>=0 && h<24) && (m>=0 && m<60) && (s>=0 && s<60)){
+            System.out.print("Valid");
+        }
+        else {
+            System.out.print("Invalid");
+        }
+    }
+}
+2.write a program by using switch case
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        switch(h)
+        {
+            case 1:
+                System.out.println("CSE");
+                break;
+            case 2:
+                 System.out.println("EEE");
+                 break;
+            case 3:
+                 System.out.println("CSBS");
+                 break;
+            case 4:
+                 System.out.println("CS");
+                 break;
+            case 5:
+                System.out.println("AIML");
+                break;
+            default :
+                System.out.println("Invalid");
+        }
+    }
+}
+3.Perform a calculator program by using the switch statement
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char h = sc.next().charAt(0);
+        switch(h)
+        {
+            case '+':
+                System.out.println(a+b);
+                break;
+            case '-':
+                 System.out.println(a-b);
+                 break;
+            case '/':
+                 System.out.println(a/b);
+                 break;
+            case '*':
+                 System.out.println(a*b);
+                 break;
+            
+            default :
+                System.out.println("Invalid");
+        }
+    }
+}
+4.Get the start and ending range from the user and print the value 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        for (;s<=e;s++)
+        System.out.print(s+" ");
+    }
+}
+5.Calculate the factor.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i =1;i<=n/2;i++){
+        if(n%i == 0){
+            System.out.print(i+" ");
+           }
+        }
+        System.out.print(n);
+    }
+}
+6.Calculate the factorial
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        int fac = 1;
+        Scanner sc = new Scanner(System.in);
+        int f = sc.nextInt();
+        for(int i =1;i<=f;i++){
+            fac = fac*i;
+        }
+        System.out.print(fac);
+    }
+}
+7.Print the multiple table with the given value
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        for(int i =1;i<=a;i++){
+            System.out.println(i +"*" +b + "=" +i*b);
+        }
+    }
+}
+8.Program for print the multiplication table
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int result = 0;
+        for(int i =1;i<=n;i++){
+            result+=m;
+            System.out.println(i +"*" +m +"="+result);
+        }
+    }
+}
+9.Count the number of digit
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count = 0;
+        while(n!=0){
+            n = n/10;
+            count+=1;
+        }
+        System.out.print(count);
+       
+    }
+}
+10.Calculate the sum of the digit
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count = 0,num = 0;
+        while(n!=0){
+            num = n%10;
+            n = n/10;
+            count+=num;
+        }
+        System.out.print("Sum of the digit:"+count);
+       
+    }
+}
+11.Print the number in reverse order
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a,rev=0;
+        int num = sc.nextInt();
+        while(num!=0){
+            a = num%10;
+            rev=rev*10+a;
+            num=num/10;
+        }
+        System.out.println(rev);
+    }
+}
