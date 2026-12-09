@@ -180,3 +180,21 @@ class Main{
         System.out.println(rev);
     }
 }
+12.Count the same number that present in the given digit
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d,count=0;
+        int num = sc.nextInt();
+        int s = sc.nextInt();
+        while(num!=0){
+            d = num%10;
+            if(d == s){
+                count+=1;
+            }
+            num = num/10;
+        }
+        System.out.println(count);
+    }
+}
