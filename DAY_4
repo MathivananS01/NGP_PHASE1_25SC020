@@ -15,3 +15,66 @@ class Main{
         System.out.print(count);
     }
 }
+2.Check wether the given number is prime or not prime
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int count = 0;
+        int n = sc.nextInt();
+        for(int i = 2;i<=n/2;i++){
+            if(n%i==0&&n>0){
+                count+=1;
+                break;
+            }
+        }
+        if (count == 0){
+            System.out.print("Prime number");
+        }
+        else{
+            System.out.print("Non Prime Number");
+        }
+    }
+}
+3.Check and print the prime number within the given range
+ import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        for (int i =s;i<e;i++){
+            int count = 0;
+            for(int j = 2;j<i/2;j++){
+                if(i%j == 0){
+                  count++;
+                  break;
+                }
+            }
+            if ( count == 0){
+                System.out.println(i);
+                }
+        }
+    }
+}
+4.Find the wether the given number is prefect number
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n,sum=0;
+        int s = sc.nextInt();
+        for(int i=1;i<=s/2;i++){
+            if(s%i == 0){
+              sum+=i;
+                
+            }
+        }
+        if ( sum == s){
+            System.out.print("Perfect Number");
+        }
+        else {
+            System.out.print("Not Prefect Number");
+        }
+    }
+}
