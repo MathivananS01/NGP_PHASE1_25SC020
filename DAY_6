@@ -1,0 +1,25 @@
+1.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int sum =0;
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i =0;i<n-1;i++)
+        arr[i]=sc.nextInt();
+        int num = (n*(n+1))/2;
+        for(int i=0;i<n-1;i++){
+            sum+=arr[i];
+        }
+        int miss = num - sum;
+        System.out.print("The missing number is " +miss);
+    }
+}
+OUTPUT:
+5
+1
+3
+5
+4
+The missing number is 2
