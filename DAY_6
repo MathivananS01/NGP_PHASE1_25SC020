@@ -44,3 +44,29 @@ OUTPUT:
 2 3 2 4 3
 The single number in the array :4
 3.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int i,j;
+        int r = sc.nextInt();
+        int c = sc.nextInt();
+        int arr[][] = new int[r][c];
+        for(i = 0;i<r;i++){
+            for(j=0;j<c;j++){
+                arr[i][j] = sc.nextInt();
+            }
+        }
+        for(i=0;i<r;i++,System.out.println()){
+            for(j=0;j<c;j++){
+                System.out.print(arr[i][j] +" ");
+            }
+        }
+    }
+}
+OUTPUT:
+2 2
+10 20 30 40
+10 20 
+30 40 
+4.
