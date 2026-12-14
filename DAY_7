@@ -1,1 +1,179 @@
+1.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        System.out.print(h);
+    }
+}
+OUTPUT:
+Hello world
+Hi Mathi
+Hi Mathi
+2.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        System.out.println(h);
+        int num = h.length();
+        System.out.println(num);
+        int c =0;
+        for(char ch:h.toCharArray())
+        c++;
+        System.out.println(c);
+    }
+}
+OUTPUT:
+Hello world
+HI MATHI
+HI MATHI
+8
+8
+3.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            if (ch == ' ')
+            w++;
+        }
+        System.out.print("No of words:" +(w+1));
+    }
+}
+OUTPUT:
+Hello world
+HI MATHI VANAN
+No of words:3
+4.By using the trim().
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine().trim();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            if (ch == ' ')
+            w++;
+        }
+        System.out.print("No of words:" +(w+1));
+    }
+}
+OUTPUT:
+Hello world
+ HI MATHI VANAN 
+No of words:3
+
+5.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine().trim();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+    ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+            w++;
+        }
+        System.out.print("No of vowels:" +w);
+    }
+}
+OUTPUT:
+Hello world
+HI MATHI VANAN
+No of vowels:5
+6.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine().trim().toUpperCase();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            if(ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+            w++;
+        }
+        System.out.print("No of vowels:" +w);
+    }
+}
+OUTPUT:
+  Hello world
+Hi Mathi vanan
+No of vowels:5
+7.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            ch = (char)(ch+32);
+            if(ch == 'a' || ch == 'i' || ch == 'e' || ch == 'o' || ch =='u')
+            w++;
+        }
+        System.out.print("No of vowels:" +w);
+    }
+}
+OUTPUT:
+Hello world
+HI MATHIVANAN
+No of vowels:5
+8.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        int w =0;
+        for( char ch:h.toCharArray()){
+            if(ch>='A' && ch<='Z'){
+                System.out.print((char)(ch+32));
+            }
+            else if(ch>='a' && ch<='z'){
+                System.out.print((char)(ch-32));
+            }
+            else {
+                System.out.print(ch);
+            }
+        }
+    }
+}
+OUTPUT:
+Hello world
+Hi maTHI
+hI MAthi
+9.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String rev =" ";
+        String h = sc.nextLine();
+        for(char ch:h.toCharArray()){
+            rev = ch+rev;
+        }
+        System.out.println("The reverse of the given string is " +rev);
+    }
+}
+OUTPUT:
+Hello world
+TOPIC
+The reverse of the given string is CIPOT 
+10.
 
