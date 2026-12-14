@@ -237,4 +237,50 @@ OUTPUT:
 MADAM
 The given string is palindrome.
 13.
-
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String s2 = sc.nextLine();
+        StringBuilder sb = new StringBuilder(s1);
+        sb.append(s2);
+        System.out.print(sb);
+    }
+}
+OUTPUT:
+Java
+Program
+JavaProgram
+14.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int st = sc.nextInt();
+        int ed = sc.nextInt();
+        StringBuilder sb = new StringBuilder(s);
+        sb.delete(st,ed);
+        System.out.print(sb);
+    }
+}
+OUTPUT:
+MATHI
+0 1
+ATHI
+15.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int st = sc.nextInt();
+        StringBuilder sb = new StringBuilder(s);
+        sb.deleteCharAt(st);
+        System.out.print(sb);
+    }
+OUTPUT:
+MATHI
+2
+MAHI
