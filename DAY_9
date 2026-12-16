@@ -92,3 +92,26 @@ OUTPUT:
 100 200 100
 Simple interest :20000
 5.
+import java.util.*;
+class Main{
+    double n ;
+    Main(double r){
+        this.n =r;
+    }
+    void display(){
+        double sq = Math.pow(n,(double)(2));
+        double cu = Math.pow(n,(double)(3));
+        System.out.println("Square of the num :"+(int)(sq));
+        System.out.println("Cube of the num : "+(int)(cu));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double m = sc.nextDouble();
+        Main obj = new Main(m);
+        obj.display();
+    }
+}
+OUTPUT:
+5
+Square of the num :25
+Cube of the num : 125
