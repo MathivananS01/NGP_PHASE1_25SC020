@@ -142,3 +142,29 @@ class Main{
 OUTPUT:
 8
 Not a Perfect square.
+
+7.
+import java.util.*;
+class Main{
+    void ps(int n){
+        int c = 0;
+        for(int i =1;i<=n/2;i++){
+            if(i*i*i == n){
+                c = 1;
+                System.out.print("Perfect cube.");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a Perfect cube.");
+    }
+    public static void main(String[] args){
+            Scanner sc = new Scanner(System.in);
+            int n = sc.nextInt();
+            Main m = new Main();
+            m.ps(n);
+        }
+}
+
+OUTPUT:27
+Perfect cube.
