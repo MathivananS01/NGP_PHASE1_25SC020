@@ -1,1 +1,94 @@
-
+1.parameterized and default constructor
+class Main{
+    int rollno;
+    String names;
+    Main(){
+        System.out.println("Constructor is working");
+    }
+    Main(int rollno,String names){
+        System.out.println(rollno + " "+names);
+    }
+    public static void main(String[] aegs){
+        Main obj = new Main();
+        Main obj1 = new Main(20,"mathi");
+        System.out.println("Java programming");
+    }
+}
+OUTPUT:
+Constructor is working
+20 mathi
+Java programming
+2.Only parameterized Constructor.
+import java.util.*;
+class Main{
+    int rollno;
+    String names;
+    Main(){
+        System.out.println("Constructor is working");
+    }
+    Main(int r,String m){
+        this.rollno = r;
+        this.names = m;
+        System.out.println(rollno + " "+names);
+    }
+    public static void main(String[] aegs){
+        Scanner sc  = new Scanner(System.in);
+        int r = sc.nextInt();
+        String n = sc.nextLine();
+        Main obj1 = new Main(r,n);
+        System.out.println("Java programming");
+    }
+}
+OUTPUT:
+20 MATHI 
+20  MATHI
+Java programming
+3.Find the area of the rectangle by using the constructor
+import java.util.*;
+class Main{
+    int lengths ;
+    int breadth;
+    Main(int l,int r){
+        this.lengths = l;
+        this.breadth = r;
+    }
+    void display(){
+        int area = lengths*breadth;
+        System.out.print("Area of the rectangle :"+area);
+    }
+    public static void main (String[] args) {
+          Scanner sc = new Scanner(System.in);
+          int n = sc.nextInt();
+          int m = sc.nextInt();
+          Main obj1 = new  Main(n,m);
+          obj1.display();
+    }
+}
+OUTPUT:
+10 5
+Area of the rectangle :50
+4.Calculating the simple interest 
+import java.util.*;
+class Main{
+    int p,r,t;
+    Main(int l,int b,int c ){
+        this.p = l;
+        this.r = b;
+        this.t = c;
+    }
+    void display(){
+        System.out.print("Simple interest :"+(p*r*t/100));
+    }
+    public static void main (String[] args) {
+          Scanner sc = new Scanner(System.in);
+          int n = sc.nextInt();
+          int m = sc.nextInt();
+          int o = sc.nextInt();
+          Main obj1 = new  Main(n,m,o);
+          obj1.display();
+    }
+}
+OUTPUT:
+100 200 100
+Simple interest :20000
+5.
