@@ -115,3 +115,30 @@ OUTPUT:
 5
 Square of the num :25
 Cube of the num : 125
+
+6.
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c = 0;
+        for(int i =1;i<=n/2;i++){
+            if(i*i == n){
+                c = 1;
+                System.out.print("Perfect square.");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a Perfect square.");
+    }
+    public static void main(String[] args){
+            Main m = new Main();
+            m.ps();
+        }
+}
+
+OUTPUT:
+8
+Not a Perfect square.
