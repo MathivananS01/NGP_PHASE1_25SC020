@@ -27,4 +27,266 @@ OUTPUT:
 Silver
 Gold
 Silver
-2.
+2.Multi-level inheritance
+class Grandfather 
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class child extends Father
+{
+    void gen3()
+    {
+       System.out.println("Diamond"); 
+    }
+}
+class Main{
+    public static void main(String[] args){
+        System.out.println("Multilevel inheritance");
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        child c = new child();
+        System.out.println("Grandfather properties");
+        g.gen1();
+        System.out.println("Father properties");
+        f.gen1();
+        f.gen2();
+        System.out.println("Son properties");
+        c.gen1();
+        c.gen2();
+        c.gen3();
+        
+    }
+}
+OUTPUT:
+Multilevel inheritance
+Grandfather properties
+Silver
+Father properties
+Silver
+Gold
+Son properties
+Silver
+Gold
+Diamond
+3.Hierarchial inheritance
+class Father
+{
+    void gen1()
+    {
+        System.out.println("Gold");
+    }
+}
+class son extends Father
+{
+    void gen2()
+
+    {
+        System.out.println("Diamond");
+    }
+}
+class daughter extends Father
+{
+    void gen3()
+    {
+       System.out.println("Platinum"); 
+    }
+}
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hierarchial inheritance");
+        Father f = new Father();
+        son s = new son();
+        daughter d = new daughter();
+        System.out.println("Father properties");
+        f.gen1();
+        System.out.println("Son properties");
+        s.gen1();
+        s.gen2();
+        System.out.println("Daughter properties");
+        d.gen1();
+        d.gen3();
+        
+    }
+}
+OUTPUT:
+Hierarchial inheritance
+Father properties
+Gold
+Son properties
+Gold
+Diamond
+Daughter properties
+Gold
+Platinum
+4.Hybrid inheritance
+class Grandfather 
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class daughter extends Father
+{
+    void g3(){
+        System.out.println("Platinum");
+    }
+}
+class son extends Father
+{
+    void gen3()
+    {
+       System.out.println("Diamond"); 
+    }
+}
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hierachial inheritance");
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        son s = new son();
+        daughter d = new daughter();
+        System.out.println("Grandfather properties");
+        g.gen1();
+        System.out.println("Father properties");
+        f.gen1();
+        f.gen2();
+        System.out.println("Son properties");
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Daughter properties");
+        d.gen1();
+        d.gen2();
+        d.g3();
+    }
+}
+OUTPUT:
+Hierachial inheritance
+Grandfather properties
+Silver
+Father properties
+Silver
+Gold
+Son properties
+Silver
+Gold
+Diamond
+Daughter properties
+Silver
+Gold
+Platinum
+5.Final Class:
+final class Grandfather 
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+OUTPUT:
+Main.java:8: error: cannot inherit from final Grandfather
+class Father extends Grandfather
+                     ^
+1 error
+6.Final Methods:
+class Grandfather 
+{
+    final void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen1()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        g.gen1();
+        f.gen1();
+        f.gen1();
+    }
+}
+OUTPUT:
+Main.java:10: error: gen1() in Father cannot override gen1() in Grandfather
+    void gen1()
+         ^
+  overridden method is final
+1 error
+7.Final Variable:
+class Grandfather 
+{
+     void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        final int a = 10;
+        a = 20;
+        System.out.print(a);
+        //Father f = new Father();
+        //Grandfather g = new Grandfather();
+        //g.gen1();
+        //f.gen2();
+        //f.gen1();
+    }
+}
+OUTPUT:
+Main.java:19: error: cannot assign a value to final variable a
+        a = 20;
+        ^
+1 error
+8.
