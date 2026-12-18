@@ -286,3 +286,26 @@ Shape Area Calculation
 Area of Circle: 78.5
 Area of Rectangle: 150.0
 Area of Triangle: 250.0
+6.
+abstract class Vehicle
+{
+    abstract void start();
+}
+class Car extends Vehicle
+{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Car obj1 = new Car();
+        obj1.start();
+        //Vehicle obj3 = new Vehicle();
+        //obj3.start();
+    }
+}
+OUTPUT:
+Bike starts by using selfstart
+7.
