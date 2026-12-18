@@ -51,4 +51,82 @@ mathi
 15 15.0
 165165.0 m
 3.
-
+import java.util.*;
+class student{
+    String name;
+    int reg;
+    student(String name,int reg){
+        this.name = name;
+        this.reg = reg;
+    }
+    int calculateTotal(int m1, int m2){
+        return m1+m2;
+    }
+    int calculateTotal(int m1, int m2, int m3){
+        return m1+m2+m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4){
+        return m1+m2+m3+m4;
+    }
+    void display(int total){
+        System.out.println("..Student detail...");
+        System.out.println("Student Name: "+name);
+        System.out.println("Student Register Number: "+reg);
+        System.out.println("Total Marks: "+total);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Student Name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter Student Register Number: ");
+        int reg = sc.nextInt();
+        student s = new student(name,reg);
+System.out.print("Enter Number of subject: ");
+int num = sc.nextInt();
+int total = 0;
+switch(num) 
+{
+    case 2:
+        System.out.print("Enter Mark1: ");
+        int m1 = sc.nextInt();
+        System.out.print("Enter Mark2: ");
+        int m2 =sc.nextInt();
+        total = s.calculateTotal(m1,m2);
+        break;
+    case 3:
+        System.out.print("Enter Mark1: ");
+        m1 = sc.nextInt();
+        System.out.print("Enter Mark2: ");
+        m2 =sc.nextInt();
+        System.out.print("Enter Mark3: ");
+        int m3 = sc.nextInt();
+        total = s.calculateTotal(m1,m2,m3);
+        break;
+    case 4:
+        System.out.print("Enter Mark1: ");
+        m1 = sc.nextInt();
+        System.out.print("Enter Mark2: ");
+        m2 =sc.nextInt();
+        System.out.print("Enter Mark3: ");
+        m3 = sc.nextInt();
+        System.out.print("Enter Mark4: ");
+        int m4 = sc.nextInt();
+        total = s.calculateTotal(m1,m2,m3,m4);
+        break;
+    default:
+        System.out.println("Invalid Input");
+}
+s.display(total);
+    }
+}
+OUTPUT:
+Enter Student Name: Mathi
+Enter Student Register Number: 20
+Enter Number of subject: 3
+Enter Mark1: 70
+Enter Mark2: 60
+Enter Mark3: 50
+..Student detail...
+Student Name: Mathi
+Student Register Number: 20
+Total Marks: 180
