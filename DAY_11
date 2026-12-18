@@ -318,3 +318,91 @@ OUTPUT:
 Car start by using the key
 Bike starts by using selfstart
 7.
+interface camera
+{
+    void photo();
+}
+interface Music
+{
+    void playsongs();
+}
+class Vivo implements camera,Music
+{
+public void photo()
+{
+    System.out.println("Clarity is good");
+}
+public void playsongs()
+{
+    System.out.println("Sound is clear without noise");
+}
+}
+class Main{
+    public static void main (String[] args) {
+        Vivo obj = new Vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}
+OUTPUT:
+Clarity is good
+Sound is clear without noise
+8.
+
+import java.util.*;
+
+interface Payment {
+    public abstract void pay(double amount);
+}
+
+class GooglePay implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Google Pay");
+        System.out.println("Amount Paid: " + amount);
+    }
+}
+
+class CreditCard implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Credit Card");
+        System.out.println("Amount Paid: " + amount);
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("1. Google Pay");
+        System.out.println("2. Credit Card");
+
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+
+        System.out.print("Enter payment amount: ");
+        double amount = sc.nextDouble();
+
+        Payment p;
+
+        if (choice == 1) {
+            p = new GooglePay();
+            p.pay(amount);
+        }
+        else if (choice == 2) {
+            p = new CreditCard();
+            p.pay(amount);
+        }
+        else {
+            System.out.println("Invalid Choice");
+        }
+
+        sc.close();
+    }
+}
+OUTPUT:
+1. Google Pay
+2. Credit Card
+Enter your choice: 2
+Enter payment amount: 15162
+Payment Method: Credit Card
+Amount Paid: 15162.0
