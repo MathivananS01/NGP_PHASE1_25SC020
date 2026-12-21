@@ -53,7 +53,7 @@ Main.java:4: error: cannot find symbol
   symbol:   class integer
   location: class Main
 2 errors
-4.Modifying the Arraylisted by using the insertion operation and get.
+4.Modifying the Arraylisted by using the insertion operation,get and remove the element in the ArrayListed.
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -66,6 +66,10 @@ class Main{
         obj.add(1,23);
         System.out.println(obj);
         System.out.println(obj.get(3));
+        obj.add(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
     }
 }
 OUTPUT:
@@ -74,3 +78,5 @@ OUTPUT:
 [10, 20, 30, 40, 50]
 [10, 23, 20, 30, 40, 50]
 30
+[10, 100, 23, 20, 30, 40, 50]
+[10, 100, 23, 20, 30, 50]
