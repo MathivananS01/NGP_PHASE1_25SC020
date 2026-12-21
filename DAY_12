@@ -185,4 +185,93 @@ CLEAR ALL THE ELEMENT BY USING THE CLEAR().
 CHECK WETHER THE LINKEDLIST IS EMPTY OR NOT.
 true
 6.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("Enter " +n+ " subject marks:");
+        for(int i =0;i<n;i++)
+            obj.add(sc.nextInt());
+        System.out.println("Student Marks:");
+        for(int i =0;i<n;i++)
+        System.out.println(obj.get(i));
+        int sum = 0;
+        double avg = 0;
+        for(int i = 0;i<n;i++){
+            sum+=obj.get(i);
+            avg = (double) sum/n;
+        }
+        System.out.println("Total Marks: "+sum);
+        System.out.printf("Total Marks: %.1f",avg);
+    }
+}
+OUTPUT:
+5
+Enter 5 subject marks:
+56
+98
+85
+62
+75
+Student Marks:
+56
+98
+85
+62
+75
+Total Marks: 376
+Total Marks: 75.2
+7.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = 5;
+        System.out.println("Enter " +n+ " subject marks:");
+        for(int i =0;i<n;i++)
+            obj.add(sc.nextInt());
+        System.out.println("Product Prices:");
+        int sum = 0;
+        for(int i = 0;i<n;i++){
+            System.out.println(obj.get(i));
+            sum+=obj.get(i);
+        }
+        System.out.println("Total Amount: Rs. "+sum);
+        int d =0;
+        if(sum<1000)
+        d = 0;
+        else if(sum>1000 && sum<2999)
+        d = 10;
+        else if(sum>3000 && sum<4999)
+        d = 15;
+        else
+        d=20;
+        System.out.println("Discount: "+d+"%");
+        int discount = (sum*d)/100;
+        System.out.println("Discount Amount: Rs. "+discount);
+        int total = sum - discount;
+        System.out.println("Final Bill Amount: Rs. "+total);
+    }
+}
+OUTPUT:
+Enter 5 subject marks:
+500
+1000
+1500
+800
+1200
+Product Prices:
+500
+1000
+1500
+800
+1200
+Total Amount: Rs. 5000
+Discount: 20%
+Discount Amount: Rs. 1000
+Final Bill Amount: Rs. 4000
+8.
 
