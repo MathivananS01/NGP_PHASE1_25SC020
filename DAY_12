@@ -1,0 +1,76 @@
+1.Arratlisted program value initialized
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        obj.add(3.5);
+        obj.add('a');
+        obj.add("hello");
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+[10, 20, 30, 3.5, a, hello]
+2.ArrayListed Program get the value at the run time
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n  = sc.nextInt();
+        for(int i = 0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+2
+10 20
+[10, 20]
+3.In ArrayListed we use the generic function <integer>.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList<integer> obj = new ArrayList<integer>();
+        obj.add(3);
+        obj.add(2.5);
+        obj.add(2);
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+Main.java:4: error: cannot find symbol
+        ArrayList<integer> obj = new ArrayList<integer>();
+                  ^
+  symbol:   class integer
+  location: class Main
+Main.java:4: error: cannot find symbol
+        ArrayList<integer> obj = new ArrayList<integer>();
+                                               ^
+  symbol:   class integer
+  location: class Main
+2 errors
+4.Modifying the Arraylisted by using the insertion operation and get.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n  = sc.nextInt();
+        for(int i = 0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,23);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 23, 20, 30, 40, 50]
+30
