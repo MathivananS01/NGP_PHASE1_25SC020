@@ -161,3 +161,29 @@ OUTPUT:
 2
 25
 10.
+import java.util.*;
+
+class Main {
+
+    static int countDigits(int n) {
+        if (n == 0)
+            return 0;
+
+        return 1 + countDigits(n / 10);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        if (n == 0)
+            System.out.println("Number of digits: 1");
+        else
+            System.out.println("Number of digits: " + countDigits(Math.abs(n)));
+    }
+}
+OUTPUT:
+Enter a number: 456      
+Number of digits: 3
