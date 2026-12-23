@@ -140,3 +140,24 @@ class Solution {
 OUTPUT:
 Input: n = 16
 Output: true
+9.
+import java.util.*;
+class Main {
+    static int power(int a, int n) {
+        if (n == 0)
+            return 1;
+        return a * power(a, n - 1);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int n = sc.nextInt();
+        System.out.println(power(a, n));
+    }
+}
+OUTPUT:
+5
+2
+25
+10.
