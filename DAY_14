@@ -1,0 +1,55 @@
+1.
+class Main{
+    static void display(int n ){
+        if(n>0){
+        display(n-1);
+        System.out.print(n+" ");
+        }
+    }
+    public static void main (String[] args) {
+        int n = 3;
+        display(n);
+    }
+}
+OUTPUT:
+1 2 3 
+2.
+import java.util.*;
+class Main{
+    static int sum =0;
+    static void display(int n ){
+        if(n>0){
+        display(n-1);
+        sum = sum+n;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        display(n);
+        System.out.print(sum);
+    }
+}
+OUTPUT:
+5
+Sum of the n  natural number: 15
+3.
+import java.util.*;
+class Main{
+    static int sum =1;
+    static void display(int n ){
+        if(n>1){
+        sum =sum*n;
+        display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        display(n);
+        System.out.print("Factorial of the n  natural number: "+sum);
+    }
+}
+OUTPUT:
+5
+Factorial of the n  natural number: 120
