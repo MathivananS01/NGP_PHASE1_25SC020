@@ -78,3 +78,54 @@ OUTPUT:
 10 20 30 40 50 60
 Array after swapping:
 60 50 40 30 20 10 
+4.
+import java.util.*;
+class Main {
+    static void reverse(int arr[], int start, int end) {
+        if (start >= end) {
+            return;
+        }
+        int temp = arr[start];
+        arr[start] = arr[end];
+        arr[end] = temp;
+        reverse(arr, start + 1, end - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        reverse(arr, 0, n - 1);
+        System.out.println("Reversed Array:");
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+OUTPUT:
+5
+1 2 3 4 5
+Reversed Array:
+5 4 3 2 1 
+5.
+import java.util.*;
+class Main {
+    static void reverse(String str, int i) {
+        if (i < 0) {
+            return;
+        }
+        System.out.print(str.charAt(i));
+        reverse(str, i - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a string:");
+        String str = sc.nextLine();
+        reverse(str, str.length() - 1);
+    }
+}
+OUTPUT:
+Enter a string:Mathi
+ihtaM
