@@ -1,1 +1,80 @@
-
+1.
+import java.util.*;
+class Main{
+    static int sum(int a[] ,int n){
+        if(n == 0){
+            return 0;
+        }
+        return a[n-1]+sum(a,n-1);
+    }
+    
+public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    int a[] = new int[n];
+    for(int i = 0;i<n;i++)
+    a[i] = sc.nextInt();
+    int ans = sum(a,n);
+    System.out.print(ans);
+   }
+}
+OUTPUT:
+5
+10 20 30 4  0 5
+105
+2.
+import java.util.*;
+class Main {
+    static int max(int a[], int n) {
+        if(n==1)
+        return a[0];
+        int res = max(a,n-1);
+        if(a[n-1]>res)
+        return a[n-1];
+        return res;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a[] = new int[n];
+        for(int i = 0; i < n; i++) 
+        a[i] = sc.nextInt();
+        int result = max(a, n);
+        System.out.println("Maximum element: " + result);
+    }
+}
+OUTPUT:
+5
+12 54 152 45 12
+Maximum element: 152
+3.
+import java.util.*;
+class Main {
+    static void swap(int arr[], int start, int end) {
+        if (start >= end) {
+            return;
+        }
+        int temp = arr[start];
+        arr[start] = arr[end];
+        arr[end] = temp;
+        swap(arr, start + 1, end - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        swap(arr, 0, n - 1);
+        System.out.println("Array after swapping:");
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+OUTPUT:
+6
+10 20 30 40 50 60
+Array after swapping:
+60 50 40 30 20 10 
