@@ -274,3 +274,229 @@ OUTPUT:
 6
 Not Found.
 6.
+import java.util.*;
+class Node {
+    int data;
+    Node next;
+    Node pre;
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+}
+class Main {
+    Node head, tail;
+    void insert(int d) {
+        Node n = new Node(d);
+        if (head == null) {
+            head = n;
+            tail = n;
+        } 
+        else {
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+    }
+    void display() {
+        if (head == null) {
+            System.out.println("LinkedList is empty");
+            return;
+        }
+        Node temp = head;
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+        System.out.println();
+    }
+    void reverseDisplay() {
+        if (tail == null) {
+            System.out.println("LinkedList is empty");
+            return;
+        }
+        Node temp = tail;
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.pre;
+        }
+        System.out.println();
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+        int d = sc.nextInt();
+        while (d != -1) {
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        System.out.println("Forward:");
+        m.display();
+        System.out.println("Backward:");
+        m.reverseDisplay();
+    }
+}
+OUTPUT:
+10 203 0    30 40 50 -1
+Forward:
+10 20 30 40 50 
+Backward:
+50 40 30 20 10 
+7.
+import java.util.*;
+class Node {
+    int data;
+    Node next;
+    Node pre;
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+}
+class Main {
+    Node head, tail;
+    void insert(int d) {
+        Node n = new Node(d);
+        if (head == null) {
+            head = n;
+            tail = n;
+        } 
+        else {
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+    }
+    void display() {
+        if (head == null) {
+            System.out.println("LinkedList is empty");
+            return;
+        }
+        Node temp = head;
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+        System.out.println();
+    }
+    void reverseDisplay() {
+        if (tail == null) {
+            System.out.println("LinkedList is empty");
+            return;
+        }
+        Node temp = tail;
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.pre;
+        }
+        System.out.println();
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+        int n = sc.nextInt();
+        int i =0;
+        while (i<n) {
+            int d = sc.nextInt();
+            m.insert(d);
+            i++;
+        }
+        System.out.println("Forward:");
+        m.display();
+        System.out.println("Backward:");
+        m.reverseDisplay();
+    }
+}
+OUTPUT:
+10 20 30          5
+10 20 30 40 50 60
+Forward:
+10 20 30 40 50 
+Backward:
+50 40 30 20 10 
+8.
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+    Node pre;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+}
+
+class Main {
+    Node head, tail;
+
+    void insert(int d) {
+        Node n = new Node(d);
+
+        if (head == null) {
+            head = n;
+            tail = n;
+        } 
+        else {
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+    }
+
+    void display(int t) {
+        int c = 0;
+
+        if (head == null) {
+            System.out.println("LinkedList is empty");
+            return;
+        }
+
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+
+            if (temp.data == t) {
+                c++;
+            }
+
+            temp = temp.next;
+        }
+
+        System.out.println();
+        System.out.println("Target element: " + t);
+        System.out.println("Count: " + c);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+
+        int t = sc.nextInt();
+
+        System.out.println("Forward:");
+        m.display(t);
+    }
+}
+OUTPUT:
+5
+1 1 5 2 1
+1
+Forward:
+1 1 5 2 1 
+Target element: 1
+Count: 3
+9.
